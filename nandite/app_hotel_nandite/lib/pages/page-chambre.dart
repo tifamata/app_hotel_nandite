@@ -52,7 +52,7 @@ class _PageChambreState extends State<PageChambre> {
                     decoration: BoxDecoration(
                       borderRadius: BorderRadius.circular(12),
                       image: const DecorationImage(
-                        image: AssetImage('assets/images/image_chambre_superieure.jpg'),
+                        image: AssetImage('assets/images/image_chambre_standard.png'),
                         fit: BoxFit.cover,
                       ),
                     ),
@@ -86,7 +86,7 @@ class _PageChambreState extends State<PageChambre> {
                     decoration: BoxDecoration(
                       borderRadius: BorderRadius.circular(12),
                       image: const DecorationImage(
-                        image: AssetImage('assets/images/image_chambre_standard.jpg'),
+                        image: AssetImage('assets/images/image_chambre_superieure.jpg'),
                         fit: BoxFit.cover,
                         ),
                     ),
@@ -230,7 +230,7 @@ class _PageChambreState extends State<PageChambre> {
                         ),
                     ),
 
-                    child: Column(
+                    child: Stack(
                       children: [
                         Positioned(
                           bottom: 15,
@@ -267,7 +267,7 @@ class _PageChambreState extends State<PageChambre> {
                       ),
                     ),
 
-                    child: Column(
+                    child: Stack(
                       children: [
                         Positioned(
                           bottom: 15,

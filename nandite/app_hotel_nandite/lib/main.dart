@@ -11,13 +11,12 @@ class MonAppliHotel extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
 
-    debugShowCheckedModeBanner: false,
-      
-       title: 'Hotel Nandite',
+      title: 'Hotel Nandite',
 
-       initialRoute: Routeur.routeAccueil,
-       routes: Routeur.routes,
+      initialRoute: Routeur.routeAccueil,
+      routes: Routeur.routes,
     );
   }
 }
