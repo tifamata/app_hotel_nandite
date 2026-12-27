@@ -14,15 +14,19 @@ class _PageChambreState extends State<PageChambre> {
       body: SingleChildScrollView(
         child: Column(
           children: [
-            //Bouton retour a laccueil
-            TextButton(
+            //Retour a laccueil
+            Align(
+              alignment: Alignment.topLeft,
+            child: IconButton(
+              icon: const Icon(Icons.arrow_back),
               onPressed: () {
-                Navigator.pushNamed(context, '/page-accueil');
+                Navigator.pushNamedAndRemoveUntil(
+                  context,
+                  '/page-accueil',
+                  (route) => false,
+                );
               },
-              child: const Text(
-                "Retour a l'accueil",
-                style: TextStyle(color: Colors.black, fontSize: 16),
-              ),
+            ),
             ),
             //Titre de la page
             Container(
